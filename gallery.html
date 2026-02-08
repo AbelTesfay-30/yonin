@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Yonin Dental Clinic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-tooth"></i>
+                    <span>Yonin Dental</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="appointment.html">Appointment</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>Take a look at our modern facility and happy patients</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="clinic">Clinic</button>
+                <button class="filter-btn" data-filter="equipment">Equipment</button>
+                <button class="filter-btn" data-filter="team">Team</button>
+                <button class="filter-btn" data-filter="patients">Patients</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Clinic Images -->
+                <div class="gallery-item" data-category="clinic">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600" alt="Reception Area">
+                    <div class="gallery-overlay">
+                        <h3>Reception Area</h3>
+                        <p>Welcoming and comfortable waiting space</p>
+                        <button class="view-btn" onclick="openLightbox(0)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="clinic">
+                    <img src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?w=600" alt="Treatment Room">
+                    <div class="gallery-overlay">
+                        <h3>Treatment Room</h3>
+                        <p>Modern and sterile treatment facilities</p>
+                        <button class="view-btn" onclick="openLightbox(1)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="clinic">
+                    <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600" alt="Waiting Area">
+                    <div class="gallery-overlay">
+                        <h3>Waiting Area</h3>
+                        <p>Comfortable seating for our patients</p>
+                        <button class="view-btn" onclick="openLightbox(2)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Equipment Images -->
+                <div class="gallery-item" data-category="equipment">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600" alt="Dental Equipment">
+                    <div class="gallery-overlay">
+                        <h3>Advanced Equipment</h3>
+                        <p>State-of-the-art dental technology</p>
+                        <button class="view-btn" onclick="openLightbox(3)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="equipment">
+                    <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600" alt="Dental Chair">
+                    <div class="gallery-overlay">
+                        <h3>Dental Chair</h3>
+                        <p>Comfortable patient chairs</p>
+                        <button class="view-btn" onclick="openLightbox(4)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="equipment">
+                    <img src="https://images.unsplash.com/photo-1629909615957-be38b9e8e4c4?w=600" alt="Dental Tools">
+                    <div class="gallery-overlay">
+                        <h3>Professional Tools</h3>
+                        <p>High-quality dental instruments</p>
+                        <button class="view-btn" onclick="openLightbox(5)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Team Images -->
+                <div class="gallery-item" data-category="team">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600" alt="Dental Team">
+                    <div class="gallery-overlay">
+                        <h3>Our Expert Team</h3>
+                        <p>Professional and caring dentists</p>
+                        <button class="view-btn" onclick="openLightbox(6)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="team">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600" alt="Dentist">
+                    <div class="gallery-overlay">
+                        <h3>Experienced Dentist</h3>
+                        <p>Years of expertise in dental care</p>
+                        <button class="view-btn" onclick="openLightbox(7)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="team">
+                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600" alt="Dental Staff">
+                    <div class="gallery-overlay">
+                        <h3>Friendly Staff</h3>
+                        <p>Dedicated to patient care</p>
+                        <button class="view-btn" onclick="openLightbox(8)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Patient Images -->
+                <div class="gallery-item" data-category="patients">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600" alt="Happy Patient">
+                    <div class="gallery-overlay">
+                        <h3>Happy Patients</h3>
+                        <p>Satisfied with our services</p>
+                        <button class="view-btn" onclick="openLightbox(9)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="patients">
+                    <img src="https://images.unsplash.com/photo-1626736985932-d8b9758c320e?w=600" alt="Child Patient">
+                    <div class="gallery-overlay">
+                        <h3>Pediatric Care</h3>
+                        <p>Gentle care for children</p>
+                        <button class="view-btn" onclick="openLightbox(10)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="patients">
+                    <img src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=600" alt="Consultation">
+                    <div class="gallery-overlay">
+                        <h3>Patient Consultation</h3>
+                        <p>Personalized treatment plans</p>
+                        <button class="view-btn" onclick="openLightbox(11)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="clinic">
+                    <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600" alt="Dental Office">
+                    <div class="gallery-overlay">
+                        <h3>Modern Office</h3>
+                        <p>Clean and professional environment</p>
+                        <button class="view-btn" onclick="openLightbox(12)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <span class="prev-lightbox" onclick="changeLightbox(-1)">&#10094;</span>
+        <span class="next-lightbox" onclick="changeLightbox(1)">&#10095;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+
+    <!-- CTA Section -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Smile?</h2>
+                <p>Book your appointment today and experience our world-class dental care</p>
+                <a href="appointment.html" class="btn btn-light">Schedule Appointment</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="logo">
+                        <i class="fas fa-tooth"></i>
+                        <span>Yonin Dental</span>
+                    </div>
+                    <p>Professional dental care with modern technology and expert doctors.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="appointment.html">Book Appointment</a></li>
+                        <li><a href="blog.html">Dental Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Teeth Cleaning</a></li>
+                        <li><a href="services.html">Orthodontics</a></li>
+                        <li><a href="services.html">Dental Implants</a></li>
+                        <li><a href="services.html">Emergency Care</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> 0914803280</li>
+                        <li><i class="fas fa-envelope"></i> azaheltrading@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Yonin Dental Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
